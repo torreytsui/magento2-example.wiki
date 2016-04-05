@@ -20,7 +20,51 @@ Magento 2 seems to have taken care the `Web Services` part already.
 
 ### Catalog product example
 
+http://magento2-example.dev/rest/V1/products
+```
 
+```
+
+[Magento/Catalog/etc/webapi.xml](https://github.com/magento/magento2/blob/develop/app/code/Magento/Catalog/etc/webapi.xml)
+```xml
+<?xml version="1.0"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Webapi:etc/webapi.xsd">
+
+    <!-- Product Service -->
+    <route url="/V1/products" method="POST">
+        <service class="Magento\Catalog\Api\ProductRepositoryInterface" method="save"/>
+        <resources>
+            <resource ref="Magento_Catalog::products" />
+        </resources>
+    </route>
+    <route url="/V1/products/:sku" method="PUT">
+        <service class="Magento\Catalog\Api\ProductRepositoryInterface" method="save" />
+        <resources>
+            <resource ref="Magento_Catalog::products" />
+        </resources>
+    </route>
+    <route url="/V1/products/:sku" method="DELETE">
+        <service class="Magento\Catalog\Api\ProductRepositoryInterface" method="deleteById"/>
+        <resources>
+            <resource ref="Magento_Catalog::products" />
+        </resources>
+    </route>
+    <route url="/V1/products" method="GET">
+        <service class="Magento\Catalog\Api\ProductRepositoryInterface" method="getList"/>
+        <resources>
+            <resource ref="Magento_Catalog::products" />
+        </resources>
+    </route>
+    <route url="/V1/products/:sku" method="GET">
+        <service class="Magento\Catalog\Api\ProductRepositoryInterface" method="get"/>
+        <resources>
+            <resource ref="Magento_Catalog::products" />
+        </resources>
+    </route>
+    ....
+</routes>
+```
 
 [Magento/Catalog/Api/ProductRepositoryInterface.php](https://github.com/magento/magento2/blob/develop/app/code/Magento/Catalog/Api/ProductRepositoryInterface.php)
 ```php
