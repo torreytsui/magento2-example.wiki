@@ -20,9 +20,88 @@ Magento 2 seems to have taken care the `Web Services` part already.
 
 ### Catalog product example
 
-http://magento2-example.dev/rest/V1/products
-```
-
+http://magento2-example.dev/rest/V1/products?searchCriteria[current_page]=1&searchCriteria[page_size]=1
+```xml
+<?xml version="1.0"?>
+<response>
+  <items>
+    <item>
+      <id>1</id>
+      <sku>Oreo</sku>
+      <name>Oreo</name>
+      <attribute_set_id>4</attribute_set_id>
+      <price>1</price>
+      <status>1</status>
+      <visibility>4</visibility>
+      <type_id>simple</type_id>
+      <created_at>2016-04-04 14:47:23</created_at>
+      <updated_at>2016-04-04 14:47:23</updated_at>
+      <product_links/>
+      <options/>
+      <tier_prices/>
+      <custom_attributes>
+        <item>
+          <attribute_code>description</attribute_code>
+          <value>&lt;p&gt;This is oreo&lt;/p&gt;</value>
+        </item>
+        <item>
+          <attribute_code>meta_title</attribute_code>
+          <value>Oreo</value>
+        </item>
+        <item>
+          <attribute_code>meta_keyword</attribute_code>
+          <value>Oreo</value>
+        </item>
+        <item>
+          <attribute_code>meta_description</attribute_code>
+          <value>Oreo &lt;p&gt;This is oreo&lt;/p&gt;</value>
+        </item>
+        <item>
+          <attribute_code>image</attribute_code>
+          <value>/o/r/oreo.png</value>
+        </item>
+        <item>
+          <attribute_code>small_image</attribute_code>
+          <value>/o/r/oreo.png</value>
+        </item>
+        <item>
+          <attribute_code>thumbnail</attribute_code>
+          <value>/o/r/oreo.png</value>
+        </item>
+        <item>
+          <attribute_code>options_container</attribute_code>
+          <value>container2</value>
+        </item>
+        <item>
+          <attribute_code>required_options</attribute_code>
+          <value>0</value>
+        </item>
+        <item>
+          <attribute_code>has_options</attribute_code>
+          <value>0</value>
+        </item>
+        <item>
+          <attribute_code>url_key</attribute_code>
+          <value>oreo</value>
+        </item>
+        <item>
+          <attribute_code>swatch_image</attribute_code>
+          <value>/o/r/oreo.png</value>
+        </item>
+        <item>
+          <attribute_code>tax_class_id</attribute_code>
+          <value>2</value>
+        </item>
+      </custom_attributes>
+    </item>
+  </items>
+  <search_criteria>
+    <filter_groups/>
+    <page_size>1</page_size>
+    <current_page>1</current_page>
+  </search_criteria>
+  <total_count>2047</total_count>
+</response>
 ```
 
 [Magento/Catalog/etc/webapi.xml](https://github.com/magento/magento2/blob/develop/app/code/Magento/Catalog/etc/webapi.xml)
