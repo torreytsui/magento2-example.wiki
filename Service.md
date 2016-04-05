@@ -8,7 +8,7 @@ Magento calls it [service contract](http://devdocs.magento.com/guides/v2.0/exten
 On the diagram, the `service` keyword appears twice: `Web services` and `Module service contract`.
 What we are referring to for FH integration is on the `web services` part, while the actual magento service layer is `module service contract`
 
-The service layer is an abstraction for decoupling modules' dependencies. Only the service layer is appearance across modules. As a result, when there is any cross modules communication needed, they can only invoke the service layer. A service is a PHP interface. The interface guarantees not change and therefore this is the contract.
+The service layer is an abstraction for decoupling modules' dependencies. When there is any cross modules invocation needed, they can invoke the service layer. A service is a PHP interface. The interface guarantees not change and therefore this is the contract.
 
 # Service Contract as Web Service
 
@@ -19,6 +19,8 @@ Magento 2 seems to have taken care the `Web Services` part already.
 `Module service contract` can be configured as `Web Services`.
 
 ### Catalog product example
+
+
 
 [Magento/Catalog/Api/ProductRepositoryInterface.php](https://github.com/magento/magento2/blob/develop/app/code/Magento/Catalog/Api/ProductRepositoryInterface.php)
 ```php
