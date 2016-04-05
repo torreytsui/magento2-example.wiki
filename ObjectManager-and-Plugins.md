@@ -30,3 +30,6 @@ The di.xml defines a VarnishPlugin to be executed around the creation of `FrontC
         return $response;
     }
 ```
+
+## Intercept controller dispatch
+
