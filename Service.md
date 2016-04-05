@@ -16,6 +16,17 @@ Magento 2 seems to have taken care the `Web Services` part already.
 
 `Module service contract` can be configured as `Web Services`.
 
-## Catalog product example
+### Catalog product example
 
-[Product Repository](https://github.com/magento/magento2/blob/develop/app/code/Magento/Catalog/Api/ProductRepositoryInterface.php)
+[Magento/Catalog/Api/ProductRepositoryInterface.php](https://github.com/magento/magento2/blob/develop/app/code/Magento/Catalog/Api/ProductRepositoryInterface.php)
+```php
+interface ProductRepositoryInterface
+{
+    public function save(...);
+    public function get(...);
+    public function getById(...);
+    public function delete(...);
+    public function deleteById(...);
+    public function getList(...);
+}
+```
