@@ -8,7 +8,7 @@ The di.xml defines a VarnishPlugin to be executed around the creation of `FrontC
     <plugin name="front-controller-varnish-cache" type="Magento\PageCache\Model\App\FrontController\VarnishPlugin"/>
 </type>
 ```
-[vendor/magento/module-page-cache/Model/App/FrontController/VarnishPlugin.php](https://github.com/magento/magento2/blob/develop/app/code/Magento/PageCache/Model/App/FrontController/VarnishPlugin.php#L50)
+[VarnishPlugin::aroundDispatch](https://github.com/magento/magento2/blob/develop/app/code/Magento/PageCache/Model/App/FrontController/VarnishPlugin.php#L50) executes during creation of `FrontControllerInterface`
 ```
     public function aroundDispatch(
         \Magento\Framework\App\FrontControllerInterface $subject,
