@@ -1,4 +1,4 @@
-### service contract and web service
+# service contract and web service
 Magento [service layer](http://devdocs.magento.com/guides/v2.0/architecture/archi_perspectives/arch_diagrams.html) is more like the service in Domain Driven Design.
 
 Magento calls it [service contract](http://devdocs.magento.com/guides/v2.0/extension-dev-guide/service-contracts/service-contracts.html)
@@ -8,14 +8,14 @@ What we are referring to for FH integration is on the `web services` part, while
 
 The service layer is an abstraction for decoupling modules' dependencies. Only the service layer is appearance across modules. As a result, when there is any cross modules communication needed, they can only invoke the service layer. A service is a PHP interface. The interface guarantees not change and therefore this is the contract.
 
-### Service contract as web service
+# Service contract as web service
 
-[Configure services as web APIs|http://devdocs.magento.com/guides/v2.0/extension-dev-guide/service-contracts/service-to-web-service.html]
+[Configure services as web APIs](http://devdocs.magento.com/guides/v2.0/extension-dev-guide/service-contracts/service-to-web-service.html)
 
 Magento 2 seems to have taken care the `Web Services` part already.
 
 `Module service contract` can be configured as `Web Services`.
 
-### Example
+## Catalog product example
 
-[Product Repository|https://github.com/magento/magento2/blob/develop/app/code/Magento/Catalog/Api/ProductRepositoryInterface.php]
+[Product Repository](https://github.com/magento/magento2/blob/develop/app/code/Magento/Catalog/Api/ProductRepositoryInterface.php)
